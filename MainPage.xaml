@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppHotel.MainPage"
+             BackgroundColor="#F5F5F5">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="25">
+
+            <Label Text="Maui Hotel"
+                   FontSize="32"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"
+                   TextColor="#2D2C3E"/>
+
+            <Frame Padding="0" HasShadow="True" CornerRadius="20">
+                <Image Source="hotel.jpg"
+                       Aspect="AspectFill"
+                       HeightRequest="200"/>
+            </Frame>
+
+            <Label Text="Bem-vindo ao app de demonstração do Maui Hotel!"
+                   FontSize="18"
+                   TextColor="#444"
+                   HorizontalOptions="Center"
+                   HorizontalTextAlignment="Center"/>
+
+            <Button Text="Reservar"
+                    BackgroundColor="#3F51B5"
+                    TextColor="White"
+                    CornerRadius="15"
+                    HeightRequest="50"/>
+
+            <Button Text="Sobre o App"
+                    BackgroundColor="#009688"
+                    TextColor="White"
+                    CornerRadius="15"
+                    HeightRequest="50"
+                    Clicked="BtnSobre_Clicked"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
